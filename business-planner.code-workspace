@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "business-planner-app"
+		},
+		{
+			"path": "business-planner-server"
+		}
+	],
+    "settings": {}
+}
